@@ -144,6 +144,56 @@ Navigation bar is available at the top of every page.
 
 
 ========================================================
+  DATABASE STRUCTURE
+========================================================
+
+The system uses PostgreSQL with two main tables:
+
+1. ROOMS TABLE:
+   ![Rooms Table](images/table%20rooms.png)
+
+2. BOOKINGS TABLE:
+   ![Bookings Table](images/table%20bookings.png)
+
+
+========================================================
+  API TESTING WITH POSTMAN
+========================================================
+
+All API endpoints have been tested using Postman. Below are the screenshots:
+
+ROOMS API ENDPOINTS:
+--------------------
+
+1. GET All Rooms:
+   ![Get All Rooms](images/get%20all%20rooms.png)
+
+2. GET Room by ID:
+   ![Get Room by ID](images/get%20room%20by%20id.png)
+
+3. POST Add New Room:
+   ![Add New Room](images/add%20new%20room.png)
+
+4. PUT Update Room:
+   ![Update Room](images/update%20room.png)
+
+BOOKINGS API ENDPOINTS:
+-----------------------
+
+1. GET All Bookings:
+   ![Get All Bookings](images/get%20all%20bookings.png)
+
+2. POST Create Booking:
+   ![Create Booking](images/create%20booking.png)
+
+3. PUT Release Booking:
+   ![Release Booking](images/release%20booking.png)
+
+4. DELETE Cancel Booking:
+   ![Cancel Booking](images/cancel%20booking.png)
+
+
+========================================================
   TECH STACK
 ========================================================
 
