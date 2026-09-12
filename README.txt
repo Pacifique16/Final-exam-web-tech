@@ -11,7 +11,7 @@ SSRBS/
 
 
 ========================================================
-  PART 1: BACKEND - SPRING BOOT
+  PART 1: BACKEND -- SPRING BOOT
 ========================================================
 
 PREREQUISITES
